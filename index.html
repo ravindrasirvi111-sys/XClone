@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XClone — Share what's happening</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">𝕏</div>
+      <nav>
+        <a class="active" href="#">⌂ <span>Home</span></a>
+        <a href="#">⌕ <span>Explore</span></a>
+        <a href="#">♧ <span>Notifications</span></a>
+        <a href="#">✉ <span>Messages</span></a>
+        <a href="#">▣ <span>Bookmarks</span></a>
+        <a href="#">♙ <span>Profile</span></a>
+      </nav>
+      <button class="post-button" onclick="document.querySelector('#postText').focus()">Post</button>
+      <div class="profile-mini"><div class="avatar">Y</div><div><b>Your Name</b><small>@yourusername</small></div></div>
+    </aside>
+
+    <main class="feed">
+      <header><h2>Home</h2><div class="tabs"><button class="selected">For you</button><button>Following</button></div></header>
+      <section class="composer">
+        <div class="avatar">Y</div>
+        <div class="compose-content">
+          <textarea id="postText" maxlength="280" placeholder="What is happening?!"></textarea>
+          <div class="compose-footer"><span id="counter">0 / 280</span><button id="publish">Post</button></div>
+        </div>
+      </section>
+      <section id="posts" aria-live="polite">
+        <article class="post">
+          <div class="avatar">D</div><div class="post-body">
+            <div class="post-meta"><b>Dev Community</b> <span>@devcommunity · 2h</span></div>
+            <p>Build something. Break something. Learn something. Repeat. 💻</p>
+            <div class="actions"><button class="like">♡ <span>24</span></button><button>↻ <span>8</span></button><button>▢ <span>3</span></button><button>↗</button></div>
+          </div>
+        </article>
+        <article class="post">
+          <div class="avatar purple">A</div><div class="post-body">
+            <div class="post-meta"><b>Alex Morgan</b> <span>@alexcodes · 5h</span></div>
+            <p>Small progress is still progress. Keep showing up and keep building. 🚀</p>
+            <div class="actions"><button class="like">♡ <span>51</span></button><button>↻ <span>12</span></button><button>▢ <span>6</span></button><button>↗</button></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside class="rightbar">
+      <div class="search">⌕ <input placeholder="Search"></div>
+      <section class="panel"><h3>What's happening</h3>
+        <div class="trend"><small>Technology · Trending</small><b>#WebDevelopment</b><small>12.4K posts</small></div>
+        <div class="trend"><small>Technology · Trending</small><b>JavaScript</b><small>8,210 posts</small></div>
+        <div class="trend"><small>Trending</small><b>#100DaysOfCode</b><small>5,430 posts</small></div>
+      </section>
+      <p class="muted">About · Privacy Policy · Terms<br>© 2026 XClone</p>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
